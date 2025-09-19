@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-19T09:56:53 CST" name="Surefire suite" finished-at="2025-09-19T09:58:43 CST" duration-ms="109783">
+    <groups>
+      <group name="registration">
+        <method signature="RegisterTest.testPositiveRegistration()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" name="testPositiveRegistration" class="com.selenium.AutomationExercise.RegisterTest"/>
+      </group> <!-- registration -->
+    </groups>
+    <test started-at="2025-09-19T09:56:53 CST" name="Surefire test" finished-at="2025-09-19T09:58:43 CST" duration-ms="109783">
+      <class name="com.selenium.AutomationExercise.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:56:53 CST" name="setUp" finished-at="2025-09-19T09:57:49 CST" duration-ms="56120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginPageUIElements()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:57:49 CST" name="testLoginPageUIElements" description="UI Check: Verify login page contains all key fields" finished-at="2025-09-19T09:57:52 CST" duration-ms="3348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginPageUIElements -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:57:52 CST" name="captureScreenshot" finished-at="2025-09-19T09:57:52 CST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginPageUIElements status=SUCCESS method=LoginTest.testLoginPageUIElements()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="testLoginWithWrongPassword()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:58:10 CST" name="testLoginWithWrongPassword" description="Negative: Login with wrong password should fail" depends-on-groups="registration" finished-at="2025-09-19T09:58:13 CST" duration-ms="3210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithWrongPassword -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:58:13 CST" name="captureScreenshot" finished-at="2025-09-19T09:58:13 CST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithWrongPassword status=SUCCESS method=LoginTest.testLoginWithWrongPassword()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="testUserLogin()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:58:13 CST" name="testUserLogin" description="Positive: login with the account created by registration" depends-on-groups="registration" finished-at="2025-09-19T09:58:21 CST" duration-ms="7458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserLogin -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:58:21 CST" name="captureScreenshot" finished-at="2025-09-19T09:58:21 CST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testUserLogin status=SUCCESS method=LoginTest.testUserLogin()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.selenium.AutomationExercise.LoginTest@b62d79]" started-at="2025-09-19T09:58:21 CST" name="tearDown" finished-at="2025-09-19T09:58:21 CST" duration-ms="623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.selenium.AutomationExercise.LoginTest -->
+      <class name="com.selenium.AutomationExercise.RegisterTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:57:52 CST" name="setUp" finished-at="2025-09-19T09:57:55 CST" duration-ms="2184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPositiveRegistration()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:57:55 CST" name="testPositiveRegistration" description="Positive: Register new user (creates credentials for login)" finished-at="2025-09-19T09:58:10 CST" duration-ms="15081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPositiveRegistration -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:58:10 CST" name="captureScreenshot" finished-at="2025-09-19T09:58:10 CST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testPositiveRegistration status=SUCCESS method=RegisterTest.testPositiveRegistration()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="testRegisterWithExistingEmail()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:58:21 CST" name="testRegisterWithExistingEmail" description="Negative: Reusing same email should show existing-email error" depends-on-groups="registration" finished-at="2025-09-19T09:58:25 CST" duration-ms="4137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterWithExistingEmail -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:58:25 CST" name="captureScreenshot" finished-at="2025-09-19T09:58:25 CST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRegisterWithExistingEmail status=SUCCESS method=RegisterTest.testRegisterWithExistingEmail()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="testRegistrationPageUIElements()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:58:25 CST" name="testRegistrationPageUIElements" description="UI Check: Verify registration page contains all key fields" finished-at="2025-09-19T09:58:28 CST" duration-ms="2839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegistrationPageUIElements -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:58:28 CST" name="captureScreenshot" finished-at="2025-09-19T09:58:28 CST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRegistrationPageUIElements status=SUCCESS method=RegisterTest.testRegistrationPageUIElements()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.selenium.AutomationExercise.RegisterTest@6631f5ca]" started-at="2025-09-19T09:58:28 CST" name="tearDown" finished-at="2025-09-19T09:58:29 CST" duration-ms="673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.selenium.AutomationExercise.RegisterTest -->
+      <class name="com.selenium.nopcommerce.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b]" started-at="2025-09-19T09:58:29 CST" name="setUp" finished-at="2025-09-19T09:58:30 CST" duration-ms="1661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidPassword()[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b]" started-at="2025-09-19T09:58:30 CST" name="testInvalidPassword" description="Negative: Login with invalid password" finished-at="2025-09-19T09:58:34 CST" duration-ms="3273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidPassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b]" started-at="2025-09-19T09:58:34 CST" name="tearDown" finished-at="2025-09-19T09:58:34 CST" duration-ms="519" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidPassword status=SUCCESS method=LoginTest.testInvalidPassword()[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b]" started-at="2025-09-19T09:58:34 CST" name="setUp" finished-at="2025-09-19T09:58:36 CST" duration-ms="1622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b]" started-at="2025-09-19T09:58:36 CST" name="testValidLogin" description="Positive: Admin can login with valid credentials" finished-at="2025-09-19T09:58:42 CST" duration-ms="6145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b]" started-at="2025-09-19T09:58:42 CST" name="tearDown" finished-at="2025-09-19T09:58:43 CST" duration-ms="455" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:0, instance:com.selenium.nopcommerce.LoginTest@1613674b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.selenium.nopcommerce.LoginTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

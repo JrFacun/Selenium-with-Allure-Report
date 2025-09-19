@@ -1,0 +1,6 @@
+com\selenium\AutomationExercise\RegisterTest.class
+com\selenium\AutomationExercise\LoginTest.class
+com\selenium\AutomationExercise\TestData.class
+com\selenium\nopcommerce\BaseTest.class
+com\selenium\nopcommerce\LoginTest.class
+com\selenium\AutomationExercise\BaseTest.class
